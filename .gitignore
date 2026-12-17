@@ -1,0 +1,26 @@
+# Секреты и локальные настройки.
+.env
+
+# База данных создаётся автоматически при первом запуске.
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.sqlite
+data/*.sqlite3
+data/backups/
+data/receipts/
+
+# Временные файлы тестов.
+.test-tmp/
+
+# Собранные пакеты для передачи.
+/dist/
+
+# Служебные файлы Python и редакторов.
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

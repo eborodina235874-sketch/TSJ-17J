@@ -1,0 +1,2 @@
+# Сохранять CRLF в batch-файлах: cmd.exe неверно разбирает LF-only .bat.
+*.bat text eol=crlf
