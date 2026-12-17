@@ -1133,6 +1133,10 @@ class HttpTests(unittest.TestCase):
             ("/static/pdf.min.js", "text/javascript"),
             ("/static/pdf.worker.min.js", "text/javascript"),
             ("/static/favicon.svg", "image/svg+xml"),
+            ("/static/favicon.ico", "image/x-icon"),
+            ("/static/icons/icon-192.png", "image/png"),
+            ("/static/icons/icon-512.png", "image/png"),
+            ("/static/icons/apple-touch-icon.png", "image/png"),
         ):
             with self.subTest(path=path):
                 status, headers, body = self.request("GET", path)

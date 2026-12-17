@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#185140"/>
+  <g fill="none" stroke="#f8f2e7" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 460L512 160L834 460"/>
+    <path d="M310 425V660H714V425"/>
+    <rect x="378" y="480" width="80" height="80" stroke-width="22"/>
+    <rect x="566" y="480" width="80" height="80" stroke-width="22"/>
+    <rect x="456" y="565" width="112" height="95" stroke-width="26"/>
+  </g>
+  <text x="512" y="885" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="230" font-weight="700" fill="#e2b64d">17ж</text>
+</svg>

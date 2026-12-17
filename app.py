@@ -195,12 +195,19 @@ STATIC_ROUTES = {
     "/static/pdf.min.js": STATIC_DIR / "pdf.min.js",
     "/static/pdf.worker.min.js": STATIC_DIR / "pdf.worker.min.js",
     "/static/favicon.svg": STATIC_DIR / "favicon.svg",
+    "/static/favicon.ico": STATIC_DIR / "favicon.ico",
+    "/static/icon.svg": STATIC_DIR / "icon.svg",
+    "/static/icons/icon-192.png": STATIC_DIR / "icons" / "icon-192.png",
+    "/static/icons/icon-512.png": STATIC_DIR / "icons" / "icon-512.png",
+    "/static/icons/apple-touch-icon.png": STATIC_DIR / "icons" / "apple-touch-icon.png",
 }
 CONTENT_TYPES = {
     ".html": "text/html; charset=utf-8",
     ".css": "text/css; charset=utf-8",
     ".js": "text/javascript; charset=utf-8",
     ".svg": "image/svg+xml",
+    ".png": "image/png",
+    ".ico": "image/x-icon",
 }
 PORT_FALLBACK_ATTEMPTS = 10
 

@@ -155,6 +155,9 @@ def _layout(
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{_h(title)} — {BRAND}</title>
   <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/static/favicon.ico" sizes="any">
+  <link rel="icon" href="/static/icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
   <link rel="stylesheet" href="/static/styles.css">
   {extra_head}
 </head>
